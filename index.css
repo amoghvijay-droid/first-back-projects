@@ -4,4 +4,135 @@ body{
     background-position: center;
     background-attachment: fixed;
     background-size: cover;
+    flex-direction: column;
+    justify-content: center; /* horizontal center */
+    align-items: center;
 }
+
+
+    h1 {
+    font-size: 72px; /* increase or decrease as needed */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #162B1B;
+    letter-spacing: 4px;
+    margin: 0;
+    text-align: center;
+    
+    }
+    .navbar ul{
+        list-style-type: none;
+        background-color: none;
+      
+        padding: 0px;
+        margin: 0px;
+        overflow: hidden;
+
+    }
+
+
+
+
+
+    .navbar a{
+        list-style-type: none;
+        background-color: none;
+        text-decoration: none;
+        padding: 15px;
+        display: flex;
+        text-align: left;
+        color: #FAFAF9;
+
+    }
+        .navbar li{
+            float: left;
+        }
+        nav a:hover {
+    color: #FDE68A;            /* warm sunlit gold on hover */
+}
+.home-box {
+    max-width: 680px;
+    width: 90%;
+    margin: 48px auto;
+    padding: 36px 40px;
+
+    /* Warm sunlit cream matching the wall, slightly translucent */
+    background-color: rgba(253, 251, 245, 0.92);
+    backdrop-filter: blur(10px);
+
+    /* Subtle botanical border & top accent matching the leaves */
+    border: 1px solid rgba(27, 48, 34, 0.18);
+    border-top: 5px solid #1B3022;
+    border-radius: 16px;
+    box-shadow: 0 14px 34px rgba(41, 37, 36, 0.14);
+
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #E6EFE8; /* soft sage tint */
+    color: #1B3022;            /* deep botanical green */
+    font-size: 13px;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    letter-spacing: 0.4px;
+}
+
+.home-box h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #1B3022;            /* deep forest green heading */
+    margin-bottom: 14px;
+}
+
+.home-box p {
+    font-size: 16.5px;
+    line-height: 1.75;
+    color: #292524;            /* warm espresso charcoal for easy reading */
+    margin-bottom: 28px;
+}
+
+.box-actions {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background-color: #1B3022; /* matches the navbar & foliage */
+    color: #F7F5EE;            /* warm cream text */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 13px 26px;
+    border-radius: 999px;
+    transition: background-color 0.2s, transform 0.15s;
+}
+
+.primary-btn:hover {
+    background-color: #26422F;
+    transform: translateY(-1px);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #6B4423;            /* warm wood-brown tone from the desk */
+    border: 2px solid #6B4423;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 11px 24px;
+    border-radius: 999px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.secondary-btn:hover {
+    background-color: #6B4423;
+    color: #FDFBF5;
+}
+
+
+    
