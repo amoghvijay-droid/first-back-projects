@@ -6,21 +6,20 @@
   <title>TAP CART </title>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
   <link rel="stylesheet" href = "index.css">
+  
  </head>
   <body>
     <h1> TAP CART </h1>
-    <nav class="navbar">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-                <li><a href="#about">About us</a></li>
-                    <li><a href="">contact</a></li>
-                        <li><a href="">Products</a></li>
-                            <li><a href="signup.html">sign up</a></li>
-                            
-
-        </ul>
-    </nav>
-    
+<div id="menuOverlay" class ="menu-overlay" onclick="toggleMenu()"></div>
+    <button class="menu-btn" onclick="toggleMenu()">&#9776;</button>
+    <nav id="sideDrawer" class="side-drawer">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="signup.html">sign up</a>
+    <a href="#about">About us</a>
+    <a href="sale.html">Sale</a>
+    <a href="account.html">Account</a>
+  </nav>
    <main class="home-box">
     <span class="badge">0% Commission • Flat ₹199/mo</span>
     <h2>What is Tap Cart?</h2>
@@ -43,6 +42,6 @@
         website done for the sake purely for peoples 0% commision </p>
 </main>
 
-
+<script src="index.js"></script>
   </body>
 </html>

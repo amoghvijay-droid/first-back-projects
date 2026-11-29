@@ -1,0 +1,51 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #e8e2d5;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1f2e22;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 40px 20px;
+
+  /* Stacks all product rows vertically */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Places each image on the left and its description on the right */
+.product-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  background-color: #f9f7f2;
+  border-left: 5px solid #1f2e22;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.product-row img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0; /* Keeps every image the exact same square size */
+}
+
+.product-desc h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #1f2e22;
+}
+
+.product-desc p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3a463c;
+}
